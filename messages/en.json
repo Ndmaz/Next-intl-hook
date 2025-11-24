@@ -1,0 +1,10 @@
+{
+  "hero": {
+    "title": "Hello",
+    "subtitle": "Welcome"
+  },
+  "nav": {
+    "pricing": "Pricing",
+    "contact": "Contact"
+  }
+}
